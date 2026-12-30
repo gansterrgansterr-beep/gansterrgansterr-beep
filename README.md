@@ -6,7 +6,7 @@ Migrant based in Argentina seeking **official/formal employment (`en relación d
 - **WhatsApp / Phone:** [+54 11 6407-1574](https://wa.me/541164071574)
 - **Telegram:** [@Denchik1837](https://t.me/Denchik1837)
 - **Email:** gansterr.gansterr@gmail.com
-- **LinkedIn:** [linkedin.com/in/denis-kriukov-dev](https://www.linkedin.com/in/denis-kriukov-dev/)
+- **LinkedIn:** [linkedin.com/in/denis-kriukov-ar](https://www.linkedin.com/in/denis-kriukov-ar/)
 - **Languages:** Russian (Native) · Spanish (B2 — Upper-Intermediate) · English (None)
 
 ---
